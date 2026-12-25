@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.6.0.schema.json
+PackageIdentifier: TokenPylon.TokenPylon
+PackageVersion: 0.7.1
+InstallerType: zip
+NestedInstallerType: portable
+Commands:
+  - tokenpylon
+ReleaseDate: 2026-12-25
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/AndrewFribush/tokenpylon-releases/releases/download/v0.7.1/tokenpylon_0.7.1_windows_amd64.zip
+    InstallerSha256: E9FF3B5A96E08396D318FF08297A613F2EC38561C3E79F09BC58477CF40302EF
+    NestedInstallerFiles:
+      - RelativeFilePath: tokenpylon_0.7.1_windows_amd64\tokenpylon.exe
+        PortableCommandAlias: tokenpylon
+  - Architecture: arm64
+    InstallerUrl: https://github.com/AndrewFribush/tokenpylon-releases/releases/download/v0.7.1/tokenpylon_0.7.1_windows_arm64.zip
+    InstallerSha256: E61D261B0FDC8573DDAB26DA58D26DE503E83CC8AA47232D265954C84C41301F
+    NestedInstallerFiles:
+      - RelativeFilePath: tokenpylon_0.7.1_windows_arm64\tokenpylon.exe
+        PortableCommandAlias: tokenpylon
+ManifestType: installer
+ManifestVersion: 1.6.0
